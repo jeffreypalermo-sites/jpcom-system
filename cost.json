@@ -1,0 +1,53 @@
+{
+  "generated": "2026-12-05T09:38:38Z",
+  "currency": "USD",
+  "asOf": "2026-12-04",
+  "system": {
+    "yesterday": 0.18,
+    "last7Days": 1.35,
+    "monthToDate": 0.75
+  },
+  "environments": [
+    {
+      "name": "tdd",
+      "yesterday": 0.0,
+      "last7Days": 0.0,
+      "monthToDate": 0.0,
+      "topServices": []
+    },
+    {
+      "name": "uat",
+      "yesterday": 0.0,
+      "last7Days": 0.0,
+      "monthToDate": 0.0,
+      "topServices": []
+    },
+    {
+      "name": "prod",
+      "yesterday": 0.0,
+      "last7Days": 0.0,
+      "monthToDate": 0.0,
+      "topServices": []
+    },
+    {
+      "name": "shared",
+      "yesterday": 0.18,
+      "last7Days": 1.35,
+      "monthToDate": 0.75,
+      "topServices": [
+        {
+          "name": "Container Registry",
+          "monthToDate": 0.67
+        },
+        {
+          "name": "Azure DNS",
+          "monthToDate": 0.06
+        },
+        {
+          "name": "Azure Container Apps",
+          "monthToDate": 0.02
+        }
+      ]
+    }
+  ]
+}
